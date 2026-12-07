@@ -36,4 +36,4 @@ conda env delete cvmd
 
 ## Downloads
 
-My resume : [pdf](https://github.com/jgurhem/resume-markdown/releases/latest/download/resume-en.pdf)
+My resume : [html](https://jgurhem.github.io/resume-markdown/) | [pdf](https://jgurhem.github.io/resume-markdown/resume-en.pdf)
