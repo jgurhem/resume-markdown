@@ -207,6 +207,8 @@ Q. Delamea, __J. Gurhem__, D. Brasseur, D. Diakite, E. Soubiran, F. Dewas, F. Le
 
 ### Conference Articles
 
+E. Tchaleu Ngankeu, Q. Delamea, __J. Gurhem__, W. Kirschenmann, F. Lemaitre and B. Lathuilière, "Efficient Parallel Enumeration of Disjoint Minimal Failure-Inducing Subsets", Euro-Par 2026: Parallel Processing, Lecture Notes in Computer Science, pp. 614–628, 2026. [link](https://doi.org/10.1007/978-3-032-35251-4_42)
+
 Q. Delamea, J. Burman, __J. Gurhem__, M. Khairallah, W. Kirschenmann, F. Lemaitre and S. Vialle, "Cloud-Agnostic Serverless Platform for Fault-Tolerant Execution of Dynamic Task Graphs", 2025 IEEE Cloud Summit, Washington, DC, USA, June 26-27, 2025. [link](https://doi.org/10.1109/Cloud-Summit64795.2025.00014)
 
 M. Vandromme, N. Hochart, S. G. Petiton, __J. Gurhem__, M. Tsuji and M. Sato, "Sequences of Distributed Matrix-Vector Product for Very Large and Very Sparse Irregular Matrices", SC24-W: Workshops of the International Conference for High Performance Computing, Networking, Storage and Analysis, Atlanta, GA, USA, 2024. [link](https://doi.org/10.1109/SCW63240.2024.00217)
