@@ -27,11 +27,15 @@ Proven track record spanning the full product lifecycle: architecture, developme
   - Architected and implemented its core on Kubernetes and Terraform, driving its evolution from initial design to production-grade deployments scaling to 12,000+ concurrent workers on a single instance within a single cloud region in hybrid multi-cloud environments
   - Migrated tier-1 bank grid workloads off proprietary grid middleware (TIBCO DataSynapse, IBM Spectrum Symphony) onto ArmoniK in production, removing per-core licensing costs and vendor lock-in while enabling cloud elasticity across hybrid multi-cloud
   - Designed and shipped a production load balancer for ArmoniK in Rust, distributing gRPC (HTTP/2) traffic across workers at 9k req/s/core with linear multi-core scaling, sustaining 20k+ concurrent connections and 100k+ multiplexed streams with a 500 µs overhead; presented at Rust Paris 2026 ("Notre Load Balancer Rust en production")
+  - Delivered a PostgreSQL storage adapter for ArmoniK's control plane alongside MongoDB, with batched bulk inserts for task and result metadata
+  - Developed a task queue for ArmoniK with task/data affinity, scheduling tasks on the nodes that already hold their input data
 - **Product**
   - Owns ArmoniK's multi-year strategic product roadmap and oversees a portfolio of ArmoniK projects representing €700K–€1.2M in annual revenue, defining technical direction, feature prioritization, and delivering major releases on a 6-month cadence in alignment with client needs and market trends
   - Manages ArmoniK's budget and FTE resource allocation, making investment decisions across R&D, engineering, and support — spanning headcount planning, contractor engagement, and cost optimization
 - **Research & R&D**
-  - Led R&D for ArmoniK, contributing to scientific publications, and leading Aneo's involvement in the FPT4 project (successor to InterFLOP)
+  - Led R&D for ArmoniK, contributing to scientific publications, leading Aneo's involvement in the FPT4 project (successor to InterFLOP), and writing the technical documentation for the French R&D tax credit (CIR)
+  - Benchmarked ArmoniK on the Jean Zay supercomputer against Chameleon for batches of Cholesky factorizations
+  - Developed standalone and ArmoniK-based full-waveform inversion (FWI) codes on top of the SEM3D seismic solver, run on Jean Zay with initial OpenACC GPU experiments
   - Co-supervised a PhD thesis on the formal modeling, verification, and optimization of ArmoniK, bridging academic research and industrial application
 - **People**
   - Managed and mentored a cross-functional team of ~10 PhD researchers, engineers, and interns, fostering technical growth and delivering high-quality software components
@@ -146,6 +150,10 @@ __Programming Languages:__ C#, Python, Rust, Bash
 __Cloud Platforms:__ AWS (S3, EC2, SQS, AmazonMQ, DynamoDB, Elasticache, EKS, CloudWatch, Bedrock, ParallelCluster/PCS), GCP (GCS, PubSub, GKE, Cloud Logging)
 
 __Infrastructure & DevOps:__ Kubernetes, Terraform, Docker, GitHub Actions
+
+__HPC & Scientific Computing:__ Slurm, Singularity/Apptainer, OpenACC, StarPU, Chameleon, national supercomputers (Jean Zay)
+
+__Databases & Storage:__ PostgreSQL, MongoDB, Redis, S3-compatible object storage
 
 __Distributed Systems & APIs:__ gRPC, Protocol Buffers, multi‑language SDK generation (C#, Java)
 
