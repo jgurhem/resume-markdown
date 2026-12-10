@@ -207,7 +207,7 @@ __CEA-Riken Summer School - Mastering the Arm HPC ecosystem__
 `23 - 24 April 2018`
 __Parallel file systems and parallel IO libraries__
 
-## Academic Research
+## Publications & Talks
 
 ### Technical reports
 
@@ -234,6 +234,10 @@ __J. Gurhem__, M. Tsuji, S. G. Petiton, and M. Sato, "Distributed and Parallel P
 ### Extended Abstracts
 
 __J. Gurhem__, H. Calandra and S. G. Petiton, "Task-Based Sparse Matrix Vector Product and Kirchhoff Migration", 2021 Oil & Gas HPC Conference
+
+### Magazine Articles
+
+__J. Gurhem__, F. Lemaitre, "Notre Load Balancer Rust en production : le Bon, la Brute, et l’Async", Programmez!, n°277, September 2026. [link](https://www.programmez.com/magazine/article/notre-load-balancer-rust-en-production-le-bon-la-brute-et-lasync)
 
 ### Talks
 
